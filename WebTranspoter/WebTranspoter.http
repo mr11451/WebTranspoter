@@ -1,0 +1,6 @@
+@WebTranspoter_HostAddress = http://localhost:5284
+
+GET {{WebTranspoter_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
